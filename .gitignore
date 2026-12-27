@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Outputs, checkpoints, logs
+outputs/
+*.pth
+*.pt
+*.log
+*.npy
+
+# Raw hyperspectral datasets (keep small SRF matrices under data/srf/)
+data/*.mat
+data/CAVE/
+!data/srf/*.mat
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
